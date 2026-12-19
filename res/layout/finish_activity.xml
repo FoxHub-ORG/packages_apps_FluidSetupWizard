@@ -28,12 +28,17 @@
         android:orientation="vertical"
         style="@style/SudContentFrame">
 
-        <com.airbnb.lottie.LottieAnimationView
+        <TextView
             android:id="@+id/finish_illustration"
             android:layout_width="match_parent"
-            android:layout_height="0px"
+            android:layout_height="0dp"
             android:layout_weight="1"
-            android:padding="@dimen/finish_illustration_padding" />
+            android:gravity="center"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="-0.055"
+            android:textColor="?android:attr/colorAccent"
+            android:textSize="@dimen/fluid_logo_size"
+            android:text="@string/os_name" />
 
         <org.lineageos.setupwizard.NavigationLayout
             android:id="@+id/navigation_bar"

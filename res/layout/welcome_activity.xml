@@ -19,10 +19,16 @@
             android:orientation="vertical"
             android:gravity="center">
 
-            <com.airbnb.lottie.LottieAnimationView
+            <TextView
                 android:id="@+id/welcome_illustration"
-                android:layout_width="@dimen/welcome_illustration_size"
-                android:layout_height="@dimen/welcome_illustration_size" />
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="-0.055"
+            android:textColor="?android:attr/colorAccent"
+            android:textSize="@dimen/fluid_logo_size"
+            android:text="@string/os_name" />
 
             <TextView
                 android:id="@+id/welcome_greeting"

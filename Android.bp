@@ -5,7 +5,7 @@
 //
 
 android_app {
-    name: "PenguinSetupWizard",
+    name: "FluidSetupWizard",
 
     srcs: ["src/**/*.java"],
 
@@ -19,6 +19,7 @@ android_app {
         "Provision",
         "SetupWizard",
         "SetupWizardPrebuilt_versioned",
+        "SetupWizardPixelPrebuilt_versioned",
     ],
 
     optimize: {

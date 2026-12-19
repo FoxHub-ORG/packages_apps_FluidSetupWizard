@@ -13,14 +13,10 @@
     <WizardAction
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_LOCALE;end"
         id="locale">
-        <result wizard:action="sim_missing" />
-    </WizardAction>
-
-    <WizardAction
-        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_SIM_MISSING;end"
-        id="sim_missing">
         <result wizard:action="network_setup" />
     </WizardAction>
+
+
 
     <WizardAction
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_NETWORK_SETUP;end"
@@ -67,26 +63,18 @@
     <WizardAction
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.THEME_SETTINGS;end"
         id="theme_settings">
-        <result wizard:action="liquid_glass" />
-    </WizardAction>
-
-    <WizardAction
-        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LIQUID_GLASS;end"
-        id="liquid_glass">
         <result wizard:action="nos_icons" />
     </WizardAction>
+
+
 
     <WizardAction
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.NOS_ICONS;end"
         id="nos_icons">
-        <result wizard:action="panel_styles" />
-    </WizardAction>
-
-    <WizardAction
-        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.PANEL_STYLES;end"
-        id="panel_styles">
         <result wizard:action="finish" />
     </WizardAction>
+
+
 
     <WizardAction
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_SETUP_COMPLETE;end"

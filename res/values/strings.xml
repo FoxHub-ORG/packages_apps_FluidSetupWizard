@@ -5,9 +5,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">PenguinOS Setup</string>
-    <string name="os_name" translatable="false">PenguinOS</string>
-    <string name="welcome_codename" translatable="false">Celerity</string>
+    <string name="app_name">FluidOS Setup</string>
+    <string name="os_name" translatable="false">FluidOS</string>
+    <string name="welcome_codename" translatable="false">Xiaomi Pad 6</string>
 
     <string name="lineage_wizard_script_uri" translatable="false">android.resource://org.lineageos.setupwizard/raw/lineage_wizard_script</string>
     <string name="lineage_wizard_script_user_uri" translatable="false">android.resource://org.lineageos.setupwizard/raw/lineage_wizard_script_user</string>
@@ -83,16 +83,16 @@
     <string name="dark">Dark</string>
     <string name="light">Light</string>
 
-    <string name="setup_nos_icons">PenguinOS customisations</string>
-    <string name="nos_icons_description">Make PenguinOS look the way you want. You can change all of this later in Settings.</string>
-    <string name="nos_icons_toggle_label">Enable Nothing OS icons</string>
+    <string name="setup_nos_icons">Personalize your tablet</string>
+    <string name="nos_icons_description">Choose your dock and control center. You can change them later in Settings under Fluidity.</string>
+    <string name="nos_icons_toggle_label">Use the glass dock</string>
     <string name="qs_style_label">Quick Settings style</string>
     <string name="qs_style_penguin">Penguin</string>
     <string name="qs_style_default">Default</string>
     <string name="qs_style_harmony">HarmonyOS</string>
     <string name="qs_style_myui">MyUI</string>
-    <string name="qs_style_stock">Stock Android</string>
-    <string name="qs_style_coloros" translatable="false">ColorOS</string>
+    <string name="qs_style_stock">Stock · Combined shade</string>
+    <string name="qs_style_coloros" translatable="false">ColorOS · Separate notifications and controls</string>
     <string name="qs_layout_label">Quick Settings layout</string>
     <string name="qs_layout_combined">Combined</string>
     <string name="qs_layout_split">Split</string>
@@ -103,13 +103,13 @@
     <string name="volume_panel_style_expandable">Expandable</string>
     <string name="volume_panel_style_oneui">One UI</string>
     <string name="volume_panel_style_myui">MyUI</string>
-    <string name="volume_panel_style_coloros" translatable="false">ColorOS</string>
+    <string name="volume_panel_style_coloros" translatable="false">ColorOS · Separate notifications and controls</string>
     <string name="power_menu_style_label">Power menu style</string>
     <string name="power_menu_style_penguin">Penguin</string>
     <string name="power_menu_style_ios">iOS</string>
 
     <!-- What's new page -->
-    <string name="whats_new_server_url" translatable="false">https://raw.githubusercontent.com/Project-PenguinOS/OTA/main/whatsnew/{device}.json</string>
+    <string name="whats_new_server_url" translatable="false"></string>
     <string name="whats_new_title">What\'s new</string>
     <string name="whats_new_hello_subtitle">A few things changed in this update. Take a look before you dive in.</string>
     <string name="whats_new_build_subtitle"><xliff:g id="codename" example="Celerity">%1$s</xliff:g> \u2022 Build <xliff:g id="build" example="20260902">%2$s</xliff:g></string>

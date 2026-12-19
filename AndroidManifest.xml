@@ -347,6 +347,7 @@
 
         <receiver
             android:name=".UpdateReceiver"
+            android:enabled="false"
             android:directBootAware="true"
             android:exported="true">
             <intent-filter android:priority="1000">

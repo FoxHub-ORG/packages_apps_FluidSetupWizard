@@ -63,7 +63,12 @@ public class FinishActivity extends BaseSetupWizardActivity {
             logActivityState("onCreate savedInstanceState=" + savedInstanceState);
         }
         setNextText(R.string.start);
-        Illustrations.play(findViewById(R.id.finish_illustration), R.raw.finish_smile, false);
+        android.view.View logo = findViewById(R.id.finish_illustration);
+        logo.setAlpha(0f);
+        logo.setTranslationY(16f * getResources().getDisplayMetrics().density);
+        logo.animate().alpha(1f).translationY(0f).setDuration(480)
+                .setInterpolator(new android.view.animation.PathInterpolator(.2f, 0f, 0f, 1f))
+                .start();
 
         // Edge-to-edge. Needed for the background view to fill the full screen.
         final Window window = getWindow();

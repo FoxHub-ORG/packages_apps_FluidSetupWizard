@@ -59,8 +59,12 @@ public class WelcomeActivity extends SubBaseActivity {
             emergButton.setVisibility(View.GONE);
         }
 
-        LottieAnimationView illustration = findViewById(R.id.welcome_illustration);
-        Illustrations.play(illustration, R.raw.welcome_logo, false);
+        android.view.View logo = findViewById(R.id.welcome_illustration);
+        logo.setAlpha(0f);
+        logo.setTranslationY(16f * getResources().getDisplayMetrics().density);
+        logo.animate().alpha(1f).translationY(0f).setDuration(480)
+                .setInterpolator(new android.view.animation.PathInterpolator(.2f, 0f, 0f, 1f))
+                .start();
         mGreeting = new TypewriterText(findViewById(R.id.welcome_greeting),
                 getResources().getStringArray(R.array.welcome_greetings));
         mGreeting.start(GREETING_DELAY_MS);
