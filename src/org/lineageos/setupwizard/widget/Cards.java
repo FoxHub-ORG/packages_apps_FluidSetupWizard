@@ -64,7 +64,15 @@ public final class Cards {
 
         GradientDrawable fill = new GradientDrawable();
         fill.setCornerRadii(radii);
-        fill.setColor(context.getColor(R.color.setup_card_background));
+        int surface = context.getColor(R.color.setup_card_background);
+        if (row instanceof RadioButton) {
+            fill.setColor(new ColorStateList(new int[][] {
+                    {android.R.attr.state_checked}, {}
+            }, new int[] {context.getColor(R.color.fluid_selection), surface}));
+        } else {
+            fill.setColor(surface);
+        }
+        fill.setStroke(1, 0x224E78D4);
         GradientDrawable mask = new GradientDrawable();
         mask.setCornerRadii(radii);
         mask.setColor(0xFFFFFFFF);

@@ -28,7 +28,7 @@
             android:gravity="center"
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="-0.055"
-            android:textColor="?android:attr/colorAccent"
+            android:textColor="@color/fluid_accent"
             android:textSize="@dimen/fluid_logo_size"
             android:text="@string/os_name" />
 
@@ -76,7 +76,25 @@
             android:layout_weight="1"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingBottom="28dp">
+            android:padding="28dp"
+            android:background="@drawable/bg_glass_card">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/fluid_begin"
+                android:textSize="26sp"
+                android:textColor="?android:attr/textColorPrimary"
+                android:fontFamily="sans-serif-medium" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="24dp"
+                android:text="@string/fluid_begin_summary"
+                android:textSize="16sp"
+                android:textColor="?android:attr/textColorSecondary" />
 
             <Button
                 android:id="@+id/start"
@@ -84,6 +102,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="56dp"
+                android:backgroundTint="@null"
                 android:background="@drawable/bg_pill_primary"
                 android:textColor="@android:color/white"
                 android:text="@string/start" />

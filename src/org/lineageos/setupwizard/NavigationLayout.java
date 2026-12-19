@@ -40,10 +40,12 @@ public class NavigationLayout extends RelativeLayout {
         FooterButtonStyleUtils.applyPrimaryButtonPartnerResource(context, mNextButton, true);
         FooterButtonStyleUtils.applySecondaryButtonPartnerResource(context, mSkipButton, true);
         applyButtonRadius(mNextButton);
-        // After the partner styling, which gives Skip the accent as its text: on the wizard's
-        // orange gradient that could hardly be seen.
+        mNextButton.setBackgroundTintList(null);
+        mNextButton.setBackgroundResource(R.drawable.bg_pill_primary);
+        mNextButton.setTextColor(context.getColor(android.R.color.white));
+        mSkipButton.setBackgroundTintList(null);
         mSkipButton.setBackgroundResource(R.drawable.bg_pill_secondary);
-        mSkipButton.setTextColor(context.getColor(android.R.color.white));
+        mSkipButton.setTextColor(context.getColor(R.color.fluid_accent));
 
         TypedArray a = context.getTheme().obtainStyledAttributes(
                 attrs, R.styleable.NavigationLayout, 0, 0);

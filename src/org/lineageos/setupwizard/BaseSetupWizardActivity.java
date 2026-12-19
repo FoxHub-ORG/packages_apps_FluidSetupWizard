@@ -58,7 +58,7 @@ public abstract class BaseSetupWizardActivity extends AppCompatActivity implemen
     public static final int DEFAULT_TRANSITION = TransitionHelper.TRANSITION_FADE_THROUGH;
 
     private static final List<String> STEP_ORDER = List.of(
-            "WelcomeActivity", "LocaleActivity", "SimMissingActivity",
+            "WelcomeActivity", "LocaleActivity",
             "NetworkSetupActivity", "DateTimeActivity", "LocationSettingsActivity",
             "NavigationSettingsActivity", "ThemeSettingsActivity", "IconStyleActivity");
 
@@ -321,6 +321,7 @@ public abstract class BaseSetupWizardActivity extends AppCompatActivity implemen
             Cards.apply(getWindow().getDecorView());
             final View glif = findViewById(R.id.setup_wizard_layout);
             if (glif instanceof GlifLayout) {
+                glif.setBackgroundResource(R.drawable.bg_aurora);
 
                 ((GlifLayout) glif).getMixin(StatusBarMixin.class)
                         .setStatusBarBackground(Color.TRANSPARENT);
@@ -352,7 +353,7 @@ public abstract class BaseSetupWizardActivity extends AppCompatActivity implemen
         }
         final boolean night = (getResources().getConfiguration().uiMode
                 & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES;
-        final int accent = getColor(R.color.lineage_accent);
+        final int accent = getColor(R.color.fluid_accent);
         final int idle = night ? 0x59FFFFFF : 0x40000000;
 
         final LinearLayout row = new LinearLayout(this);
@@ -360,18 +361,18 @@ public abstract class BaseSetupWizardActivity extends AppCompatActivity implemen
         row.setGravity(Gravity.CENTER);
         row.setPadding(0, dp(16), 0, dp(16));
 
-        final int h = dp(7);
+        final int h = dp(5);
         for (int i = 0; i < STEP_ORDER.size(); i++) {
             final View dot = new View(this);
             final LinearLayout.LayoutParams lp =
-                    new LinearLayout.LayoutParams(i == index ? dp(20) : dp(7), h);
+                    new LinearLayout.LayoutParams(i == index ? dp(28) : dp(10), h);
             lp.setMarginStart(dp(2));
             lp.setMarginEnd(dp(2));
             dot.setLayoutParams(lp);
             final GradientDrawable g = new GradientDrawable();
             g.setShape(GradientDrawable.RECTANGLE);
             g.setCornerRadius(h / 2f);
-            g.setColor(i == index ? accent : idle);
+            g.setColor(i <= index ? accent : idle);
             dot.setBackground(g);
             row.addView(dot);
         }

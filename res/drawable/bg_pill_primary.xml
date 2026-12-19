@@ -6,8 +6,8 @@
     android:color="?android:attr/colorControlHighlight">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="@color/lineage_accent" />
-            <corners android:radius="100dp" />
+            <gradient android:angle="0" android:startColor="#185AD6" android:endColor="#6343CE" />
+            <corners android:radius="18dp" />
         </shape>
     </item>
 </ripple>

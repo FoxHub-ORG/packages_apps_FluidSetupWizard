@@ -16,10 +16,8 @@ import android.view.animation.PathInterpolator;
 import android.widget.Button;
 import android.widget.TextView;
 
-import com.airbnb.lottie.LottieAnimationView;
 import com.google.android.setupcompat.util.SystemBarHelper;
 
-import org.lineageos.setupwizard.util.Illustrations;
 import org.lineageos.setupwizard.util.SetupWizardUtils;
 import org.lineageos.setupwizard.widget.TypewriterText;
 

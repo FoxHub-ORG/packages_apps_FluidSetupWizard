@@ -4,6 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <color name="sw_page_background">#FFF2F2F2</color>
+    <color name="sw_page_background">#FFF1F5FD</color>
     <color name="sw_card">#FFFFFFFF</color>
+    <color name="fluid_accent">#3155D7</color>
+    <color name="fluid_selection">#E1EAFF</color>
 </resources>

@@ -27,7 +27,6 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.google.android.setupcompat.util.SystemBarHelper;
 
-import org.lineageos.setupwizard.util.Illustrations;
 import org.lineageos.setupwizard.util.SetupWizardUtils;
 
 public class FinishActivity extends BaseSetupWizardActivity {
@@ -62,7 +61,7 @@ public class FinishActivity extends BaseSetupWizardActivity {
         if (LOGV) {
             logActivityState("onCreate savedInstanceState=" + savedInstanceState);
         }
-        setNextText(R.string.start);
+        setNextText(R.string.fluid_finish_action);
         android.view.View logo = findViewById(R.id.finish_illustration);
         logo.setAlpha(0f);
         logo.setTranslationY(16f * getResources().getDisplayMetrics().density);

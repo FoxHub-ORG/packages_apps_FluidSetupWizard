@@ -18,7 +18,7 @@
         android:id="@+id/background"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="@color/sw_page_background"
+        android:background="@drawable/bg_aurora"
         android:visibility="visible"/>
 
     <LinearLayout
@@ -36,9 +36,18 @@
             android:gravity="center"
             android:fontFamily="sans-serif-medium"
             android:letterSpacing="-0.055"
-            android:textColor="?android:attr/colorAccent"
+            android:textColor="@color/fluid_accent"
             android:textSize="@dimen/fluid_logo_size"
             android:text="@string/os_name" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="@string/fluid_finish"
+            android:textSize="22sp"
+            android:textColor="?android:attr/textColorPrimary" />
 
         <org.lineageos.setupwizard.NavigationLayout
             android:id="@+id/navigation_bar"
